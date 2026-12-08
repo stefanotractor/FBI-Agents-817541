@@ -1482,23 +1482,15 @@ Example installation:
 pip install -r requirements.txt
 ```
 
-# API Key
+## Mistral API key
 
-This project requires a Mistral API key to run the Multi-Agent Pipeline.
-
-For the purpose of evaluation, the API key is provided below:
+The multi-agent pipeline reads `MISTRAL_API_KEY` from your environment. Create a key in [Mistral Studio](https://console.mistral.ai/) and set it locally before running the notebook.
 
 ```bash
-MISTRAL_API_KEY=6H9hgqBwYfQSjKp37F5zr1TWnyMTYitV
+export MISTRAL_API_KEY="your-mistral-api-key"
 ```
 
-To use it locally, set it as an environment variable:
-
-```bash
-export MISTRAL_API_KEY=6H9hgqBwYfQSjKp37F5zr1TWnyMTYitV
-```
-
-
+Keep the actual key out of version control.
 
 Main Python libraries used:
 
